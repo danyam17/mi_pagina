@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Seguridad Web</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+        header {
+            background: #0a0a23;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        .container {
+            margin: 40px auto;
+            max-width: 800px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin-top: 0;
+            color: #0a0a23;
+        }
+        p {
+            line-height: 1.6;
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            padding: 20px;
+            background: #eaeaea;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Proyecto de Seguridad Web</h1>
+    </header>
+
+    <div class="container">
+        <h2>Acceso Restringido</h2>
+        <p>
+            Esta página forma parte de un proyecto académico de seguridad web.  
+            Se aplicará una regla de seguridad en Cloudflare para permitir acceso únicamente desde México.
+        </p>
+
+        <p>
+            Si estás viendo esta página, significa que tu ubicación está permitida según las reglas geográficas configuradas.
+        </p>
+    </div>
+
+    <footer>
+        © 2025 - Proyecto de Seguridad Web
+    </footer>
+</body>
+</html>
